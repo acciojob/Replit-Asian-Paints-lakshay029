@@ -6,7 +6,7 @@
     margin-bottom: 20px;
 }
 
-.grid-item {
+#grid-item {
     width: 100px;
     height: 100px;
     border: 1px solid black;
